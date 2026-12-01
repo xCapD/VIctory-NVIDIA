@@ -210,6 +210,8 @@ impl Canvas {
         }
     }
 
+    /// shortcut: GDI text helper; the flat parameter list is what the menu rows hand over.
+    #[allow(clippy::too_many_arguments)]
     pub(super) fn text(
         &mut self,
         x: i32,
@@ -257,6 +259,8 @@ impl Canvas {
         }
     }
 
+    /// shortcut: GDI text helper; the flat parameter list is what the menu rows hand over.
+    #[allow(clippy::too_many_arguments)]
     pub(super) fn text_right(
         &mut self,
         right_x: i32,
